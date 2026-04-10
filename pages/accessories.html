@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Accessories - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="../index.html">SARDAR</a>
+                    </div>
+                    <ul class="nav-menu">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="new-arrivals.html">New Arrivals</a></li>
+    <li><a href="clothing.html">Clothing</a></li>
+    <li><a href="footwear.html">Footwear</a></li>
+    <li><a href="accessories.html" class="active">Accessories</a></li>
+    <li><a href="sale.html">Sale</a></li>
+</ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1620122300523-f0a2c26f3bfb?w=1600'); background-size: cover; background-position: center; padding: 80px 0; text-align: center; color: white;">
+        <div class="container">
+            <h1 style="font-size: 48px; margin-bottom: 20px;">Men's Accessories</h1>
+            <p style="font-size: 18px;">Complete your look with our premium accessories</p>
+        </div>
+    </section>
+
+    <!-- Category Sub-nav
+    <div style="background: #f8f9fa; border-bottom: 1px solid #eee;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 30px; padding: 20px 0; flex-wrap: wrap;">
+                <a href="#watches" style="text-decoration: none; color: #333; font-weight: 500;">Watches</a>
+                <a href="#belts" style="text-decoration: none; color: #333; font-weight: 500;">Belts</a>
+                <a href="#wallets" style="text-decoration: none; color: #333; font-weight: 500;">Wallets</a>
+                <a href="#bags" style="text-decoration: none; color: #333; font-weight: 500;">Bags</a>
+                <a href="#sunglasses" style="text-decoration: none; color: #333; font-weight: 500;">Sunglasses</a>
+                <a href="#caps" style="text-decoration: none; color: #333; font-weight: 500;">Caps & Hats</a>
+                <a href="#ties" style="text-decoration: none; color: #333; font-weight: 500;">Ties & Cufflinks</a>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Products Section -->
+    <section class="products-page" style="padding: 60px 0;">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters" style="margin-bottom: 40px;">
+                <select class="filter-select" id="accessory-category">
+                    <option value="">All Accessories</option>
+                    <option value="watches">Watches</option>
+                    <option value="belts">Belts</option>
+                    <option value="wallets">Wallets</option>
+                    <option value="bags">Bags</option>
+                    <option value="sunglasses">Sunglasses</option>
+                    <option value="caps">Caps & Hats</option>
+                    <option value="ties">Ties & Cufflinks</option>
+                </select>
+                <select class="filter-select" id="material-filter">
+                    <option value="">All Materials</option>
+                    <option value="leather">Leather</option>
+                    <option value="metal">Metal</option>
+                    <option value="fabric">Fabric</option>
+                    <option value="plastic">Plastic</option>
+                </select>
+                <select class="filter-select" id="sort-filter">
+                    <option value="default">Sort by: Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Top Rated</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="accessory-products"></div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Accessory products data
+        const accessoryProducts = [
+            {
+                id: 401,
+                name: "Analog Leather Watch",
+                price: 3999,
+                originalPrice: 7999,
+                image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=500",
+                category: "watches",
+                rating: 4.8
+            },
+            {
+                id: 402,
+                name: "Genuine Leather Belt",
+                price: 1299,
+                originalPrice: 2599,
+                image: "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=500",
+                category: "belts",
+                rating: 4.5
+            },
+            {
+                id: 403,
+                name: "RFID Blocking Wallet",
+                price: 1899,
+                originalPrice: 3799,
+                image: "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500",
+                category: "wallets",
+                rating: 4.6
+            },
+            {
+                id: 404,
+                name: "Leather Messenger Bag",
+                price: 4999,
+                originalPrice: 9999,
+                image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+                category: "bags",
+                rating: 4.7
+            },
+            {
+                id: 405,
+                name: "Aviator Sunglasses",
+                price: 2499,
+                originalPrice: 4999,
+                image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500",
+                category: "sunglasses",
+                rating: 4.8
+            },
+            {
+                id: 406,
+                name: "Cotton Cap",
+                price: 699,
+                originalPrice: 1399,
+                image: "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=500",
+                category: "caps",
+                rating: 4.4
+            },
+            {
+                id: 407,
+                name: "Silk Tie Set",
+                price: 1499,
+                originalPrice: 2999,
+                image: "https://images.unsplash.com/photo-1589756823695-278bc923f962?w=500",
+                category: "ties",
+                rating: 4.5
+            }
+            
+        ];
+
+        // Display accessory products
+        function displayAccessoryProducts() {
+            const productGrid = document.getElementById('accessory-products');
+            productGrid.innerHTML = accessoryProducts.map(product => createProductCard(product)).join('');
+        }
+
+        // Filter functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            displayAccessoryProducts();
+            
+            document.getElementById('accessory-category')?.addEventListener('change', filterProducts);
+            document.getElementById('material-filter')?.addEventListener('change', filterProducts);
+            document.getElementById('sort-filter')?.addEventListener('change', filterProducts);
+        });
+
+        function filterProducts() {
+            const category = document.getElementById('accessory-category').value;
+            const material = document.getElementById('material-filter').value;
+            const sort = document.getElementById('sort-filter').value;
+            
+            let filteredProducts = [...accessoryProducts];
+            
+            if (category) {
+                filteredProducts = filteredProducts.filter(p => p.category === category);
+            }
+            
+            if (sort === 'price-low') {
+                filteredProducts.sort((a, b) => a.price - b.price);
+            } else if (sort === 'price-high') {
+                filteredProducts.sort((a, b) => b.price - a.price);
+            } else if (sort === 'rating') {
+                filteredProducts.sort((a, b) => b.rating - a.rating);
+            }
+            
+            const productGrid = document.getElementById('accessory-products');
+            if (filteredProducts.length === 0) {
+                productGrid.innerHTML = '<p style="text-align: center; grid-column: 1/-1;">No products found</p>';
+            } else {
+                productGrid.innerHTML = filteredProducts.map(product => createProductCard(product)).join('');
+            }
+        }
+
+        function createProductCard(product) {
+    return `
+        <div class="product-card">
+            <div class="product-image">
+                <img src="${product.image}" alt="${product.name}">
+            </div>
+            <div class="product-info">
+                <h3>${product.name}</h3>
+                <div class="product-price">₹${product.price}</div>
+                <button class="add-to-cart" onclick="addToCart(${product.id})">Add to Cart</button>
+            </div>
+        </div>
+    `;
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="../index.html">SARDAR</a>
+                    </div>
+                    <ul class="nav-menu">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="new-arrivals.html">New Arrivals</a></li>
+    <li><a href="clothing.html">Clothing</a></li>
+    <li><a href="footwear.html">Footwear</a></li>
+    <li><a href="accessories.html">Accessories</a></li>
+    <li><a href="sale.html" class="active">Sale</a></li>
+</ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sale Banner -->
+    <section style="background: linear-gradient(135deg, #ff6b6b, #ff4757); padding: 60px 0; text-align: center; color: white;">
+        <div class="container">
+            <h1 style="font-size: 56px; margin-bottom: 20px; font-weight: 700;">MEGA SALE</h1>
+            <p style="font-size: 24px; margin-bottom: 30px;">Up to 70% Off on Selected Items</p>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; min-width: 150px;">
+                    <div style="font-size: 36px; font-weight: bold;">50-70%</div>
+                    <div>Off</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; min-width: 150px;">
+                    <div style="font-size: 36px; font-weight: bold;">Buy 2</div>
+                    <div>Get 1 Free</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; min-width: 150px;">
+                    <div style="font-size: 36px; font-weight: bold;">₹299</div>
+                    <div>Starting</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Tabs -->
+    <div style="background: #f8f9fa; border-bottom: 1px solid #eee;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 30px; padding: 20px 0; flex-wrap: wrap;">
+                <button class="offer-tab active" onclick="showOffer('all')" style="background: none; border: none; padding: 10px 20px; cursor: pointer; font-weight: 600;">All Offers</button>
+                <button class="offer-tab" onclick="showOffer('clearance')" style="background: none; border: none; padding: 10px 20px; cursor: pointer; font-weight: 600;">Clearance Sale</button>
+                <button class="offer-tab" onclick="showOffer('bogo')" style="background: none; border: none; padding: 10px 20px; cursor: pointer; font-weight: 600;">Buy 1 Get 1</button>
+                <button class="offer-tab" onclick="showOffer('combo')" style="background: none; border: none; padding: 10px 20px; cursor: pointer; font-weight: 600;">Combo Offers</button>
+                <button class="offer-tab" onclick="showOffer('flash')" style="background: none; border: none; padding: 10px 20px; cursor: pointer; font-weight: 600;">Flash Sale</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section class="products-page" style="padding: 60px 0;">
+        <div class="container">
+            <!-- Timer for Flash Sale -->
+            <div id="flash-timer" style="text-align: center; margin-bottom: 40px; display: none;">
+                <h3 style="margin-bottom: 20px;">Flash Sale Ends In:</h3>
+                <div style="display: flex; justify-content: center; gap: 20px; font-size: 24px; font-weight: bold;">
+                    <div style="background: #000; color: white; padding: 15px; border-radius: 5px; min-width: 80px;">
+                        <span id="hours">00</span>
+                        <div style="font-size: 14px;">Hours</div>
+                    </div>
+                    <div style="background: #000; color: white; padding: 15px; border-radius: 5px; min-width: 80px;">
+                        <span id="minutes">00</span>
+                        <div style="font-size: 14px;">Minutes</div>
+                    </div>
+                    <div style="background: #000; color: white; padding: 15px; border-radius: 5px; min-width: 80px;">
+                        <span id="seconds">00</span>
+                        <div style="font-size: 14px;">Seconds</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters" style="margin-bottom: 40px;">
+                <select class="filter-select" id="sale-category">
+                    <option value="">All Categories</option>
+                    <option value="tshirts">T-Shirts</option>
+                    <option value="shirts">Shirts</option>
+                    <option value="jeans">Jeans</option>
+                    <option value="hoodies">Hoodies</option>
+                    <option value="jackets">Jackets</option>
+                    <option value="footwear">Footwear</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+                <select class="filter-select" id="discount-filter">
+                    <option value="">All Discounts</option>
+                    <option value="30">30% and above</option>
+                    <option value="50">50% and above</option>
+                    <option value="70">70% and above</option>
+                </select>
+                <select class="filter-select" id="sort-filter">
+                    <option value="default">Sort by: Featured</option>
+                    <option value="discount-high">Discount: High to Low</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="sale-products"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Sale products data
+        const saleProducts = [
+            {
+                id: 501,
+                name: "Premium Cotton T-Shirt",
+                price: 1299,
+                originalPrice: 2599,
+                image: "../images/Polo/4MST2226-03_2.png",
+                category: "tshirts",
+                rating: 4.5
+            },
+            {
+                id: 502,
+                name: "Oxford Formal Shirt",
+                price: 2199,
+                originalPrice: 4399,
+                image: "../images/Shirts/s7.png",
+                category: "shirts",
+                rating: 4.6
+            },
+            {
+                id: 503,
+                name: "Slim Fit Jeans",
+                price: 2499,
+                originalPrice: 4999,
+                image: "../images/Jeans/88faf7c2b1fb55ea9945d58712023f07.png",
+                category: "jeans",
+                rating: 4.7
+            },
+            {
+                id: 504,
+                name: "Cotton Hoodie",
+                price: 1999,
+                originalPrice: 3999,
+                image: "../images/Jackets/j5.png",
+                category: "hoodies",
+                rating: 4.4
+            },
+            {
+                id: 505,
+                name: "Leather Jacket",
+                price: 5999,
+                originalPrice: 11999,
+                image: "../images/Jackets/j9.png",
+                category: "jackets",
+                rating: 4.8
+            },
+            {
+                id: 506,
+                name: "Navy Blue Blazer",
+                price: 6999,
+                originalPrice: 13999,
+                image: "../images/Jackets/j10.png",
+                category: "blazers",
+                rating: 4.9
+            },
+            {
+                id: 507,
+                name: "Cargo Shorts",
+                price: 1499,
+                originalPrice: 2999,
+                image: "../images/Jeans/Snitch_April22_0024-11.png",
+                category: "shorts",
+                rating: 4.3
+            },
+            {
+                id: 508,
+                name: "Polo T-Shirt",
+                price: 1599,
+                originalPrice: 3199,
+                image: "../images/Polo/3ab566c63dc5b0d037951f6f7e824b83.png",
+                category: "tshirts",
+                rating: 4.5
+            },
+            {
+                id: 509,
+                name: "Linen Shirt",
+                price: 2399,
+                originalPrice: 4799,
+                image: "../images/Shirts/s6.png",
+                category: "shirts",
+                rating: 4.7
+            },
+            {
+                id: 510,
+                name: "Jogger Pants",
+                price: 1799,
+                originalPrice: 3599,
+                image: "../images/Jeans/88faf7c2b1fb55ea9945d58712023f07.png",
+                category: "jeans",
+                rating: 4.4
+            },
+            {
+                id: 511,
+                name: "Denim Jacket",
+                price: 3499,
+                originalPrice: 6999,
+                image: "../images/Jackets/j7.png",
+                category: "jackets",
+                rating: 4.6
+            },
+            {
+                id: 512,
+                name: "jeans pants",
+                price: 1899,
+                originalPrice: 3799,
+                image: "../images/Jeans/4je042-02_1.png",
+                category: "tshirts",
+                rating: 4.5
+            }
+        ];
+
+        // Display sale products
+        function displaySaleProducts(offerType = 'all') {
+            let filteredProducts = [...saleProducts];
+            
+            if (offerType !== 'all') {
+                if (offerType === 'clearance') {
+                    filteredProducts = filteredProducts.filter(p => p.offer === 'Clearance' || p.offer.includes('70%'));
+                } else if (offerType === 'bogo') {
+                    filteredProducts = filteredProducts.filter(p => p.offer === 'BOGO');
+                } else if (offerType === 'combo') {
+                    filteredProducts = filteredProducts.filter(p => p.offer === 'Combo');
+                } else if (offerType === 'flash') {
+                    filteredProducts = filteredProducts.filter(p => p.offer === 'Flash Sale');
+                    document.getElementById('flash-timer').style.display = 'block';
+                } else {
+                    document.getElementById('flash-timer').style.display = 'none';
+                }
+            } else {
+                document.getElementById('flash-timer').style.display = 'none';
+            }
+            
+            const productGrid = document.getElementById('sale-products');
+            productGrid.innerHTML = filteredProducts.map(product => createProductCard(product)).join('');
+        }
+
+        // Show offer tab
+        window.showOffer = function(type) {
+            document.querySelectorAll('.offer-tab').forEach(tab => {
+                tab.classList.remove('active');
+                tab.style.borderBottom = 'none';
+            });
+            event.target.classList.add('active');
+            event.target.style.borderBottom = '2px solid #000';
+            displaySaleProducts(type);
+        }
+
+        // Filter functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            displaySaleProducts();
+            
+            document.getElementById('sale-category')?.addEventListener('change', filterProducts);
+            document.getElementById('discount-filter')?.addEventListener('change', filterProducts);
+            document.getElementById('sort-filter')?.addEventListener('change', filterProducts);
+
+            // Start flash sale timer
+            startFlashTimer();
+        });
+
+        function filterProducts() {
+            const category = document.getElementById('sale-category').value;
+            const discount = document.getElementById('discount-filter').value;
+            const sort = document.getElementById('sort-filter').value;
+            
+            let filteredProducts = [...saleProducts];
+            
+            if (category) {
+                filteredProducts = filteredProducts.filter(p => p.category === category);
+            }
+            
+            if (discount) {
+                filteredProducts = filteredProducts.filter(p => {
+                    const discountPercent = Math.round(((p.originalPrice - p.price) / p.originalPrice) * 100);
+                    return discountPercent >= parseInt(discount);
+                });
+            }
+            
+            if (sort === 'discount-high') {
+                filteredProducts.sort((a, b) => {
+                    const discountA = (a.originalPrice - a.price) / a.originalPrice;
+                    const discountB = (b.originalPrice - b.price) / b.originalPrice;
+                    return discountB - discountA;
+                });
+            } else if (sort === 'price-low') {
+                filteredProducts.sort((a, b) => a.price - b.price);
+            } else if (sort === 'price-high') {
+                filteredProducts.sort((a, b) => b.price - a.price);
+            }
+            
+            const productGrid = document.getElementById('sale-products');
+            if (filteredProducts.length === 0) {
+                productGrid.innerHTML = '<p style="text-align: center; grid-column: 1/-1;">No products found</p>';
+            } else {
+                productGrid.innerHTML = filteredProducts.map(product => createProductCard(product)).join('');
+            }
+        }
+
+        // Flash sale timer
+        function startFlashTimer() {
+            // Set the date we're counting down to (2 hours from now)
+            const countDownDate = new Date().getTime() + (2 * 60 * 60 * 1000);
+
+            const timer = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+
+                if (distance < 0) {
+                    clearInterval(timer);
+                    document.getElementById('flash-timer').innerHTML = '<h3>Flash Sale Ended!</h3>';
+                }
+            }, 1000);
+        }
+    </script>
+</body>
+</html>

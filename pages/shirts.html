@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Shirts - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .category-banner {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1598033121418-5e3fccf1b9c7?w=1600');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            text-align: center;
+            color: white;
+        }
+        .breadcrumb {
+            padding: 20px 0;
+            background: #f8f9fa;
+        }
+        .breadcrumb a {
+            color: #666;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        .breadcrumb a:hover {
+            color: #000;
+        }
+        .breadcrumb span {
+            color: #000;
+            font-weight: 600;
+        }
+        .style-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 1px solid #eee;
+        }
+        .style-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .style-card.active {
+            border: 2px solid #000;
+            background: #f8f9fa;
+        }
+        .style-card i {
+            font-size: 30px;
+            color: #000;
+            margin-bottom: 10px;
+        }
+        .filter-section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .filter-title {
+            font-weight: 600;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .color-option {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        .color-option:hover, .color-option.selected {
+            transform: scale(1.1);
+            border-color: #000;
+        }
+        .size-option {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin: 0 5px 5px 0;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .size-option:hover, .size-option.active {
+            background: #000;
+            color: white;
+            border-color: #000;
+        }
+        .active-filter {
+            background: #000;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 14px;
+        }
+        .active-filter i {
+            margin-left: 8px;
+            cursor: pointer;
+        }
+        .styling-tip {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #000;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="../index.html">SARDAR</a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="new-arrivals.html">New Arrivals</a></li>
+                        <li><a href="clothing.html" class="active">Clothing</a></li>
+                        <li><a href="footwear.html">Footwear</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="sale.html">Sale</a></li>
+                    </ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> > <a href="clothing.html">Clothing</a> > <span>Shirts</span>
+        </div>
+    </div>
+
+    <!-- Category Banner -->
+    <section class="category-banner">
+        <div class="container">
+            <h1 style="font-size: 48px; margin-bottom: 20px;">Men's Shirts</h1>
+            <p style="font-size: 18px; max-width: 600px; margin: 0 auto;">From formal to casual, explore our premium collection of shirts for every occasion.</p>
+        </div>
+    </section>
+
+    <!-- Active Filters -->
+    <div style="background: #f8f9fa; padding: 15px 0; border-bottom: 1px solid #eee;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+                <div>
+                    <span style="font-weight: bold; margin-right: 15px;" id="product-count">24</span> Products Found
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;" id="active-filters">
+                    <span class="active-filter">All Shirts <i class="fas fa-times" onclick="clearAllFilters()"></i></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <section class="products-page" style="padding: 40px 0;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 280px 1fr; gap: 30px;">
+                <!-- Sidebar Filters -->
+                <div class="filters-sidebar">
+                    <!-- Style Categories -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Shop by Style</h3>
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                            <div class="style-card active" onclick="filterByStyle('all')">
+                                <i class="fas fa-tshirt"></i>
+                                <h4>All</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('formal')">
+                                <i class="fas fa-briefcase"></i>
+                                <h4>Formal</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('casual')">
+                                <i class="fas fa-tshirt"></i>
+                                <h4>Casual</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('linen')">
+                                <i class="fas fa-sun"></i>
+                                <h4>Linen</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('checked')">
+                                <i class="fas fa-border-all"></i>
+                                <h4>Checked</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('striped')">
+                                <i class="fas fa-bars"></i>
+                                <h4>Striped</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('denim')">
+                                <i class="fas fa-jean"></i>
+                                <h4>Denim</h4>
+                            </div>
+                            <div class="style-card" onclick="filterByStyle('flannel')">
+                                <i class="fas fa-thermometer-half"></i>
+                                <h4>Flannel</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fit Filter -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Fit</h3>
+                        <div>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="fit" value="slim" onchange="applyFilters()"> Slim Fit
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="fit" value="regular" onchange="applyFilters()"> Regular Fit
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="fit" value="modern" onchange="applyFilters()"> Modern Fit
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="fit" value="tailored" onchange="applyFilters()"> Tailored Fit
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Sleeve Length -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Sleeve Length</h3>
+                        <div>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="sleeve" value="full" onchange="applyFilters()"> Full Sleeve
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="sleeve" value="half" onchange="applyFilters()"> Half Sleeve
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="sleeve" value="short" onchange="applyFilters()"> Short Sleeve
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="checkbox" name="sleeve" value="roll-up" onchange="applyFilters()"> Roll-Up Sleeve
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Color Filter -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Color</h3>
+                        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                            <div class="color-option" style="background: #fff; border: 2px solid #ddd;" onclick="filterByColor('white')" title="White"></div>
+                            <div class="color-option" style="background: #000;" onclick="filterByColor('black')" title="Black"></div>
+                            <div class="color-option" style="background: #000080;" onclick="filterByColor('navy')" title="Navy Blue"></div>
+                            <div class="color-option" style="background: #808080;" onclick="filterByColor('gray')" title="Gray"></div>
+                            <div class="color-option" style="background: #0000ff;" onclick="filterByColor('blue')" title="Blue"></div>
+                            <div class="color-option" style="background: #ff0000;" onclick="filterByColor('red')" title="Red"></div>
+                            <div class="color-option" style="background: #008000;" onclick="filterByColor('green')" title="Green"></div>
+                            <div class="color-option" style="background: #ffff00;" onclick="filterByColor('yellow')" title="Yellow"></div>
+                            <div class="color-option" style="background: #ffc0cb;" onclick="filterByColor('pink')" title="Pink"></div>
+                            <div class="color-option" style="background: #800080;" onclick="filterByColor('purple')" title="Purple"></div>
+                        </div>
+                    </div>
+
+                    <!-- Size Filter -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Size</h3>
+                        <div>
+                            <span class="size-option" onclick="selectSize(this, 's')">S</span>
+                            <span class="size-option" onclick="selectSize(this, 'm')">M</span>
+                            <span class="size-option" onclick="selectSize(this, 'l')">L</span>
+                            <span class="size-option" onclick="selectSize(this, 'xl')">XL</span>
+                            <span class="size-option" onclick="selectSize(this, 'xxl')">XXL</span>
+                            <span class="size-option" onclick="selectSize(this, '3xl')">3XL</span>
+                        </div>
+                    </div>
+
+                    <!-- Price Range -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Price Range</h3>
+                        <div>
+                            <input type="range" min="0" max="10000" value="10000" style="width: 100%;" onchange="filterByPrice(this.value)">
+                            <div style="display: flex; justify-content: space-between; margin-top: 10px;">
+                                <span>₹0</span>
+                                <span>₹<span id="price-value">10000</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Discount Filter -->
+                    <div class="filter-section">
+                        <h3 class="filter-title">Discount</h3>
+                        <div>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="radio" name="discount" value="10" onchange="filterByDiscount(10)"> 10% and above
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="radio" name="discount" value="20" onchange="filterByDiscount(20)"> 20% and above
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="radio" name="discount" value="30" onchange="filterByDiscount(30)"> 30% and above
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="radio" name="discount" value="40" onchange="filterByDiscount(40)"> 40% and above
+                            </label>
+                            <label style="display: block; margin-bottom: 10px;">
+                                <input type="radio" name="discount" value="50" onchange="filterByDiscount(50)"> 50% and above
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Reset Button -->
+                    <button onclick="resetAllFilters()" style="width: 100%; padding: 15px; background: #000; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: 600; margin-top: 20px;">
+                        Reset All Filters
+                    </button>
+                </div>
+
+                <!-- Products Section -->
+                <div>
+                    <!-- Sort and View Options -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; background: white; padding: 15px; border-radius: 10px;">
+                        <div>
+                            <select id="sort-filter" onchange="sortProducts()" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px; width: 200px;">
+                                <option value="default">Sort by: Featured</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="newest">Newest First</option>
+                                <option value="discount">Discount: High to Low</option>
+                                <option value="rating">Top Rated</option>
+                            </select>
+                        </div>
+                        <div style="display: flex; gap: 10px;">
+                            <button onclick="toggleView('grid')" style="padding: 10px; background: #000; color: white; border: none; border-radius: 5px; cursor: pointer;" id="grid-view-btn">
+                                <i class="fas fa-th"></i>
+                            </button>
+                            <button onclick="toggleView('list')" style="padding: 10px; background: #f0f0f0; border: none; border-radius: 5px; cursor: pointer;" id="list-view-btn">
+                                <i class="fas fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="product-grid" id="shirts-products"></div>
+
+                    <!-- Load More Button -->
+                    <div style="text-align: center; margin-top: 50px;">
+                        <!-- <button onclick="loadMore()" style="padding: 15px 40px; background: transparent; border: 2px solid #000; color: #000; font-weight: 600; cursor: pointer; border-radius: 5px;">
+                            Load More Products
+                        </button> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Size Chart -->
+    <section style="padding: 60px 0; background: #f8f9fa;">
+        <div class="container">
+            <h3 style="text-align: center; margin-bottom: 40px; font-size: 32px;">Shirt Size Guide</h3>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                    <thead>
+                        <tr style="background: #000; color: white;">
+                            <th style="padding: 15px;">Size</th>
+                            <th style="padding: 15px;">Neck (inches)</th>
+                            <th style="padding: 15px;">Chest (inches)</th>
+                            <th style="padding: 15px;">Shoulder (inches)</th>
+                            <th style="padding: 15px;">Sleeve (inches)</th>
+                            <th style="padding: 15px;">Length (inches)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">S (Small)</td>
+                            <td style="padding: 15px;">14 - 14.5</td>
+                            <td style="padding: 15px;">36 - 38</td>
+                            <td style="padding: 15px;">17 - 17.5</td>
+                            <td style="padding: 15px;">32 - 33</td>
+                            <td style="padding: 15px;">28 - 29</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">M (Medium)</td>
+                            <td style="padding: 15px;">15 - 15.5</td>
+                            <td style="padding: 15px;">38 - 40</td>
+                            <td style="padding: 15px;">18 - 18.5</td>
+                            <td style="padding: 15px;">33 - 34</td>
+                            <td style="padding: 15px;">29 - 30</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">L (Large)</td>
+                            <td style="padding: 15px;">16 - 16.5</td>
+                            <td style="padding: 15px;">40 - 42</td>
+                            <td style="padding: 15px;">19 - 19.5</td>
+                            <td style="padding: 15px;">34 - 35</td>
+                            <td style="padding: 15px;">30 - 31</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">XL (Extra Large)</td>
+                            <td style="padding: 15px;">17 - 17.5</td>
+                            <td style="padding: 15px;">42 - 44</td>
+                            <td style="padding: 15px;">20 - 20.5</td>
+                            <td style="padding: 15px;">35 - 36</td>
+                            <td style="padding: 15px;">31 - 32</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">XXL (Double XL)</td>
+                            <td style="padding: 15px;">18 - 18.5</td>
+                            <td style="padding: 15px;">44 - 46</td>
+                            <td style="padding: 15px;">21 - 21.5</td>
+                            <td style="padding: 15px;">36 - 37</td>
+                            <td style="padding: 15px;">32 - 33</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px; font-weight: bold;">3XL (Triple XL)</td>
+                            <td style="padding: 15px;">19 - 19.5</td>
+                            <td style="padding: 15px;">46 - 48</td>
+                            <td style="padding: 15px;">22 - 22.5</td>
+                            <td style="padding: 15px;">37 - 38</td>
+                            <td style="padding: 15px;">33 - 34</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="styling-tip">
+                <i class="fas fa-lightbulb" style="color: #ffc107; margin-right: 10px;"></i>
+                <strong>How to Measure:</strong> For best fit, measure around the fullest part of your chest, keeping the tape parallel to the floor. For neck size, measure around the base where the collar would sit.
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Shirts specific data
+        const shirtsProducts = [
+            {
+                id: 701,
+                name: "Classic White Formal Shirt",
+                price: 1899,
+                originalPrice: 3799,
+                image: "../images/Shirts/s1.png",
+                style: "formal",
+                fit: "slim",
+                sleeve: "full",
+                color: "white",
+                pattern: "solid",
+                rating: 4.6,
+                isNew: false,
+                discount: 50
+            },
+            {
+                id: 702,
+                name: "Blue Checked Casual Shirt",
+                price: 1599,
+                originalPrice: 3199,
+                image: "../images/Shirts/s2.png",
+                style: "casual",
+                fit: "regular",
+                sleeve: "full",
+                color: "blue",
+                pattern: "checked",
+                rating: 4.5,
+                isNew: true,
+                discount: 50
+            },
+            {
+                id: 703,
+                name: "Black Slim Fit Formal Shirt",
+                price: 1999,
+                originalPrice: 3999,
+                image: "../images/Shirts/s3.png",
+                style: "formal",
+                fit: "slim",
+                sleeve: "full",
+                color: "black",
+                pattern: "solid",
+                rating: 4.7,
+                isNew: false,
+                discount: 50
+            },
+            {
+                id: 704,
+                name: "Beige Linen Casual Shirt",
+                price: 2199,
+                originalPrice: 4399,
+                image: "../images/Shirts/s4.png",
+                style: "linen",
+                fit: "regular",
+                sleeve: "half",
+                color: "beige",
+                pattern: "solid",
+                rating: 4.8,
+                isNew: true,
+                discount: 50
+            },
+            {
+                id: 705,
+                name: "Navy Blue Striped Shirt",
+                price: 2099,
+                originalPrice: 4199,
+                image: "../images/Shirts/s5.png",
+                style: "striped",
+                fit: "modern",
+                sleeve: "full",
+                color: "navy",
+                pattern: "striped",
+                rating: 4.6,
+                isNew: false,
+                discount: 50
+            },
+            {
+                id: 706,
+                name: "Light Blue Denim Shirt",
+                price: 2299,
+                originalPrice: 4599,
+                image: "../images/Shirts/s6.png",
+                style: "denim",
+                fit: "regular",
+                sleeve: "full",
+                color: "blue",
+                pattern: "denim",
+                rating: 4.7,
+                isNew: true,
+                discount: 50
+            },
+            {
+                id: 707,
+                name: "Red Checked Flannel Shirt",
+                price: 1899,
+                originalPrice: 3799,
+                image: "../images/Shirts/s7.png",
+                style: "flannel",
+                fit: "regular",
+                sleeve: "full",
+                color: "red",
+                pattern: "checked",
+                rating: 4.5,
+                isNew: false,
+                discount: 50
+            },
+            {
+                id: 708,
+                name: "White Half Sleeve Casual Shirt",
+                price: 1399,
+                originalPrice: 2799,
+                image: "../images/Shirts/s8.png",
+                style: "casual",
+                fit: "regular",
+                sleeve: "half",
+                color: "white",
+                pattern: "solid",
+                rating: 4.4,
+                isNew: true,
+                discount: 50
+            }
+            
+        ];
+
+        let currentProducts = [...shirtsProducts];
+        let currentStyle = 'all';
+        let selectedSize = '';
+        let selectedColor = '';
+        let maxPrice = 10000;
+        let currentView = 'grid';
+
+        // Display products
+        function displayShirts(productsToShow = currentProducts) {
+            const productGrid = document.getElementById('shirts-products');
+            document.getElementById('product-count').textContent = productsToShow.length;
+            
+            if (productsToShow.length === 0) {
+                productGrid.innerHTML = '<p style="text-align: center; grid-column: 1/-1; padding: 50px;">No products found matching your criteria.</p>';
+                return;
+            }
+            
+            productGrid.innerHTML = productsToShow.map(product => createProductCard(product)).join('');
+        }
+
+        // Filter by style
+        function filterByStyle(style) {
+            currentStyle = style;
+            
+            document.querySelectorAll('.style-card').forEach(card => {
+                card.classList.remove('active');
+            });
+            event.currentTarget.classList.add('active');
+            
+            if (style === 'all') {
+                currentProducts = [...shirtsProducts];
+            } else {
+                currentProducts = shirtsProducts.filter(p => p.style === style);
+            }
+            
+            displayShirts(currentProducts);
+            updateActiveFilters();
+        }
+
+        // Apply all filters
+        function applyFilters() {
+            let filtered = [...shirtsProducts];
+            
+            // Style filter
+            if (currentStyle !== 'all') {
+                filtered = filtered.filter(p => p.style === currentStyle);
+            }
+            
+            // Fit filters
+            const selectedFits = Array.from(document.querySelectorAll('input[name="fit"]:checked')).map(cb => cb.value);
+            if (selectedFits.length > 0) {
+                filtered = filtered.filter(p => selectedFits.includes(p.fit));
+            }
+            
+            // Sleeve filters
+            const selectedSleeves = Array.from(document.querySelectorAll('input[name="sleeve"]:checked')).map(cb => cb.value);
+            if (selectedSleeves.length > 0) {
+                filtered = filtered.filter(p => selectedSleeves.includes(p.sleeve));
+            }
+            
+            // Color filter
+            if (selectedColor) {
+                filtered = filtered.filter(p => p.color === selectedColor);
+            }
+            
+            // Size filter
+            if (selectedSize) {
+                // In real app, you'd filter by size availability
+            }
+            
+            // Price filter
+            filtered = filtered.filter(p => p.price <= maxPrice);
+            
+            currentProducts = filtered;
+            displayShirts(currentProducts);
+            updateActiveFilters();
+        }
+
+        // Filter by color
+        function filterByColor(color) {
+            selectedColor = color;
+            
+            document.querySelectorAll('.color-option').forEach(opt => {
+                opt.classList.remove('selected');
+            });
+            event.currentTarget.classList.add('selected');
+            
+            applyFilters();
+        }
+
+        // Filter by price
+        function filterByPrice(price) {
+            maxPrice = parseInt(price);
+            document.getElementById('price-value').textContent = maxPrice;
+            applyFilters();
+        }
+
+        // Filter by discount
+        function filterByDiscount(discount) {
+            let filtered = shirtsProducts.filter(p => {
+                const discountPercent = Math.round(((p.originalPrice - p.price) / p.originalPrice) * 100);
+                return discountPercent >= discount;
+            });
+            
+            if (currentStyle !== 'all') {
+                filtered = filtered.filter(p => p.style === currentStyle);
+            }
+            
+            currentProducts = filtered;
+            displayShirts(currentProducts);
+            updateActiveFilters();
+        }
+
+        // Select size
+        function selectSize(element, size) {
+            document.querySelectorAll('.size-option').forEach(opt => {
+                opt.classList.remove('active');
+            });
+            element.classList.add('active');
+            selectedSize = size;
+            applyFilters();
+        }
+
+        // Sort products
+        function sortProducts() {
+            const sortValue = document.getElementById('sort-filter').value;
+            let sorted = [...currentProducts];
+            
+            if (sortValue === 'price-low') {
+                sorted.sort((a, b) => a.price - b.price);
+            } else if (sortValue === 'price-high') {
+                sorted.sort((a, b) => b.price - a.price);
+            } else if (sortValue === 'newest') {
+                sorted.sort((a, b) => (b.isNew ? 1 : 0) - (a.isNew ? 1 : 0));
+            } else if (sortValue === 'discount') {
+                sorted.sort((a, b) => {
+                    const discountA = (a.originalPrice - a.price) / a.originalPrice;
+                    const discountB = (b.originalPrice - b.price) / b.originalPrice;
+                    return discountB - discountA;
+                });
+            } else if (sortValue === 'rating') {
+                sorted.sort((a, b) => b.rating - a.rating);
+            }
+            
+            currentProducts = sorted;
+            displayShirts(currentProducts);
+        }
+
+        // Toggle view
+        function toggleView(view) {
+            currentView = view;
+            const grid = document.getElementById('shirts-products');
+            
+            if (view === 'list') {
+                grid.style.display = 'block';
+                document.getElementById('grid-view-btn').style.background = '#f0f0f0';
+                document.getElementById('list-view-btn').style.background = '#000';
+                document.getElementById('list-view-btn').style.color = 'white';
+                document.getElementById('grid-view-btn').style.color = '#333';
+            } else {
+                grid.style.display = 'grid';
+                document.getElementById('grid-view-btn').style.background = '#000';
+                document.getElementById('list-view-btn').style.background = '#f0f0f0';
+                document.getElementById('grid-view-btn').style.color = 'white';
+                document.getElementById('list-view-btn').style.color = '#333';
+            }
+        }
+
+        // Update active filters display
+        function updateActiveFilters() {
+            const filterContainer = document.getElementById('active-filters');
+            let filters = [];
+            
+            if (currentStyle !== 'all') {
+                filters.push(`<span class="active-filter">${currentStyle.charAt(0).toUpperCase() + currentStyle.slice(1)} <i class="fas fa-times" onclick="removeFilter('style')"></i></span>`);
+            }
+            
+            if (selectedColor) {
+                filters.push(`<span class="active-filter">${selectedColor.charAt(0).toUpperCase() + selectedColor.slice(1)} <i class="fas fa-times" onclick="removeFilter('color')"></i></span>`);
+            }
+            
+            if (selectedSize) {
+                filters.push(`<span class="active-filter">Size ${selectedSize.toUpperCase()} <i class="fas fa-times" onclick="removeFilter('size')"></i></span>`);
+            }
+            
+            if (maxPrice < 10000) {
+                filters.push(`<span class="active-filter">Under ₹${maxPrice} <i class="fas fa-times" onclick="removeFilter('price')"></i></span>`);
+            }
+            
+            if (filters.length === 0) {
+                filters.push('<span class="active-filter">All Shirts</span>');
+            }
+            
+            filterContainer.innerHTML = filters.join('');
+        }
+
+        // Remove specific filter
+        function removeFilter(filter) {
+            if (filter === 'style') {
+                currentStyle = 'all';
+                document.querySelectorAll('.style-card').forEach(card => card.classList.remove('active'));
+                document.querySelector('.style-card:first-child').classList.add('active');
+            } else if (filter === 'color') {
+                selectedColor = '';
+                document.querySelectorAll('.color-option').forEach(opt => opt.classList.remove('selected'));
+            } else if (filter === 'size') {
+                selectedSize = '';
+                document.querySelectorAll('.size-option').forEach(opt => opt.classList.remove('active'));
+            } else if (filter === 'price') {
+                maxPrice = 10000;
+                document.querySelector('input[type="range"]').value = 10000;
+                document.getElementById('price-value').textContent = '10000';
+            }
+            
+            applyFilters();
+        }
+
+        // Clear all filters
+        function clearAllFilters() {
+            currentStyle = 'all';
+            selectedSize = '';
+            selectedColor = '';
+            maxPrice = 10000;
+            
+            document.querySelectorAll('.style-card').forEach(card => card.classList.remove('active'));
+            document.querySelector('.style-card:first-child').classList.add('active');
+            
+            document.querySelectorAll('.color-option').forEach(opt => opt.classList.remove('selected'));
+            document.querySelectorAll('.size-option').forEach(opt => opt.classList.remove('active'));
+            document.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+            document.querySelectorAll('input[type="radio"]').forEach(rb => rb.checked = false);
+            document.querySelector('input[type="range"]').value = 10000;
+            document.getElementById('price-value').textContent = '10000';
+            
+            currentProducts = [...shirtsProducts];
+            displayShirts(currentProducts);
+            updateActiveFilters();
+        }
+
+        // Reset all filters
+        function resetAllFilters() {
+            clearAllFilters();
+        }
+
+        // Load more products
+        function loadMore() {
+            alert('Loading more products...');
+            // In real app, you'd load next page of products
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            displayShirts();
+        });
+    </script>
+</body>
+</html>

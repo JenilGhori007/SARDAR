@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="../index.html">SARDAR</a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="products.html">New Arrivals</a></li>
+                        <li><a href="products.html">Clothing</a></li>
+                        <li><a href="products.html">Footwear</a></li>
+                        <li><a href="products.html">Accessories</a></li>
+                        <li><a href="products.html">Sale</a></li>
+                    </ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-container">
+                <!-- Product Images -->
+                <div class="product-gallery">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800" alt="Product" class="main-image" id="main-image">
+                    <div class="thumbnail-images">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=200" alt="Thumbnail 1" class="thumbnail active" onclick="changeImage(this.src)">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=200" alt="Thumbnail 2" class="thumbnail" onclick="changeImage(this.src)">
+                        <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=200" alt="Thumbnail 3" class="thumbnail" onclick="changeImage(this.src)">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=200" alt="Thumbnail 4" class="thumbnail" onclick="changeImage(this.src)">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-detail">
+                    <h1 class="product-title">Classic White T-Shirt</h1>
+                    
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span style="color: #666; margin-left: 10px;">(120 reviews)</span>
+                    </div>
+
+                    <div class="product-price-detail">
+                        ₹1,299
+                        <span style="text-decoration: line-through; color: #999; font-size: 18px; margin-left: 10px;">₹2,599</span>
+                        <span style="color: #28a745; font-size: 16px; margin-left: 10px;">50% off</span>
+                    </div>
+
+                    <p class="product-description">
+                        Premium quality cotton t-shirt for men. Features a classic fit, soft fabric, 
+                        and durable stitching. Perfect for casual wear and daily use. Available in multiple colors.
+                    </p>
+
+                    <!-- Size Selection -->
+                    <div class="size-selector">
+                        <h3>Select Size <span style="color: #666; font-size: 14px; font-weight: normal;">Size Guide</span></h3>
+                        <div class="size-options">
+                            <button class="size-btn" onclick="selectSize(this)">S</button>
+                            <button class="size-btn" onclick="selectSize(this)">M</button>
+                            <button class="size-btn active" onclick="selectSize(this)">L</button>
+                            <button class="size-btn" onclick="selectSize(this)">XL</button>
+                            <button class="size-btn" onclick="selectSize(this)">XXL</button>
+                        </div>
+                    </div>
+
+                    <!-- Color Selection -->
+                    <div class="color-selector">
+                        <h3>Select Color</h3>
+                        <div class="color-options">
+                            <div class="color-btn" style="background: #000;" onclick="selectColor(this)" title="Black"></div>
+                            <div class="color-btn active" style="background: #fff; border: 1px solid #ddd;" onclick="selectColor(this)" title="White"></div>
+                            <div class="color-btn" style="background: #808080;" onclick="selectColor(this)" title="Grey"></div>
+                            <div class="color-btn" style="background: #0000ff;" onclick="selectColor(this)" title="Blue"></div>
+                        </div>
+                    </div>
+
+                    <!-- Quantity -->
+                    <div class="quantity-selector">
+                        <h3>Quantity</h3>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <button onclick="decrementQuantity()">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10">
+                            <button onclick="incrementQuantity()">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <button class="add-to-cart-detail" onclick="addToCartDetail()">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                    <button class="buy-now" onclick="buyNow()">
+                        Buy Now
+                    </button>
+
+                    <!-- Product Features -->
+                    <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee;">
+                        <p><i class="fas fa-check-circle" style="color: #28a745;"></i> Free Shipping on orders above ₹999</p>
+                        <p><i class="fas fa-check-circle" style="color: #28a745;"></i> 7 Days Easy Returns</p>
+                        <p><i class="fas fa-check-circle" style="color: #28a745;"></i> Cash on Delivery Available</p>
+                        <p><i class="fas fa-check-circle" style="color: #28a745;"></i> 100% Original Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Product detail page functions
+        function changeImage(src) {
+            document.getElementById('main-image').src = src;
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+                thumb.classList.remove('active');
+                if (thumb.src === src) {
+                    thumb.classList.add('active');
+                }
+            });
+        }
+
+        function selectSize(btn) {
+            document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        function selectColor(btn) {
+            document.querySelectorAll('.color-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        function decrementQuantity() {
+            const input = document.getElementById('quantity');
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        function incrementQuantity() {
+            const input = document.getElementById('quantity');
+            if (parseInt(input.value) < 10) {
+                input.value = parseInt(input.value) + 1;
+            }
+        }
+
+        function addToCartDetail() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = parseInt(urlParams.get('id')) || 1;
+            addToCart(productId);
+        }
+
+        function buyNow() {
+            addToCartDetail();
+            window.location.href = 'cart.html';
+        }
+    </script>
+</body>
+</html>

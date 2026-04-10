@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Jeans - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .category-banner {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=1600');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            text-align: center;
+            color: white;
+        }
+        .breadcrumb {
+            padding: 20px 0;
+            background: #f8f9fa;
+        }
+        .breadcrumb a {
+            color: #666;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        .breadcrumb a:hover {
+            color: #000;
+        }
+        .breadcrumb span {
+            color: #000;
+            font-weight: 600;
+        }
+        .fit-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 1px solid #eee;
+        }
+        .fit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .fit-card.active {
+            border: 2px solid #000;
+            background: #f8f9fa;
+        }
+        .fit-card img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="../index.html">SARDAR</a>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="new-arrivals.html">New Arrivals</a></li>
+                        <li><a href="clothing.html">Clothing</a></li>
+                        <li><a href="footwear.html">Footwear</a></li>
+                        <li><a href="accessories.html">Accessories</a></li>
+                        <li><a href="sale.html">Sale</a></li>
+                    </ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> > <a href="clothing.html">Clothing</a> > <span>Jeans</span>
+        </div>
+    </div>
+
+    <!-- Category Banner -->
+    <section class="category-banner">
+        <div class="container">
+            <h1 style="font-size: 48px; margin-bottom: 20px;">Men's Jeans</h1>
+            <p style="font-size: 18px; max-width: 600px; margin: 0 auto;">Find your perfect fit with our collection of premium denim jeans.</p>
+        </div>
+    </section>
+
+    <!-- Fit Guide -->
+    <!-- <section style="padding: 40px 0; background: #f8f9fa;">
+        <div class="container">
+            <h3 style="text-align: center; margin-bottom: 30px;">Shop by Fit</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px;">
+                <div class="fit-card active" onclick="filterByFit('slim')">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Slim Fit">
+                    <h4>Slim Fit</h4>
+                    <p style="font-size: 12px; color: #666;">Modern & Stylish</p>
+                </div>
+                <div class="fit-card" onclick="filterByFit('regular')">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Regular Fit">
+                    <h4>Regular Fit</h4>
+                    <p style="font-size: 12px; color: #666;">Classic Comfort</p>
+                </div>
+                <div class="fit-card" onclick="filterByFit('skinny')">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Skinny Fit">
+                    <h4>Skinny Fit</h4>
+                    <p style="font-size: 12px; color: #666;">Tapered Look</p>
+                </div>
+                <div class="fit-card" onclick="filterByFit('relaxed')">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Relaxed Fit">
+                    <h4>Relaxed Fit</h4>
+                    <p style="font-size: 12px; color: #666;">Loose & Casual</p>
+                </div>
+                <div class="fit-card" onclick="filterByFit('bootcut')">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Bootcut">
+                    <h4>Bootcut</h4>
+                    <p style="font-size: 12px; color: #666;">Western Style</p>
+                </div>
+                <div class="fit-card" onclick="filterByFit('tapered')">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Tapered">
+                    <h4>Tapered</h4>
+                    <p style="font-size: 12px; color: #666;">Modern Fit</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Products Section -->
+    <section class="products-page" style="padding: 60px 0;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; flex-wrap: wrap;">
+                <div>
+                    <h2 style="display: inline-block; margin-right: 20px;">All Jeans</h2>
+                    <span style="color: #666;" id="product-count">18 items</span>
+                </div>
+                <div style="display: flex; gap: 15px;">
+                    <select id="waist-filter" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        <option value="">Waist Size</option>
+                        <option value="28">28</option>
+                        <option value="30">30</option>
+                        <option value="32">32</option>
+                        <option value="34">34</option>
+                        <option value="36">36</option>
+                        <option value="38">38</option>
+                    </select>
+                    <select id="length-filter" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        <option value="">Length</option>
+                        <option value="30">30</option>
+                        <option value="32">32</option>
+                        <option value="34">34</option>
+                        <option value="36">36</option>
+                    </select>
+                    <select id="sort-filter" style="padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                        <option value="default">Sort by: Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="jeans-products"></div>
+        </div>
+    </section>
+
+    <!-- Size Guide -->
+    <section style="padding: 60px 0; background: #f8f9fa;">
+        <div class="container">
+            <h3 style="text-align: center; margin-bottom: 30px;">Jeans Size Guide</h3>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden;">
+                    <thead>
+                        <tr style="background: #000; color: white;">
+                            <th style="padding: 15px;">Size (Waist)</th>
+                            <th style="padding: 15px;">US Size</th>
+                            <th style="padding: 15px;">Waist (inches)</th>
+                            <th style="padding: 15px;">Hip (inches)</th>
+                            <th style="padding: 15px;">Inseam (inches)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">28</td>
+                            <td style="padding: 15px;">XS</td>
+                            <td style="padding: 15px;">28-29</td>
+                            <td style="padding: 15px;">34-35</td>
+                            <td style="padding: 15px;">30-32</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">30</td>
+                            <td style="padding: 15px;">S</td>
+                            <td style="padding: 15px;">30-31</td>
+                            <td style="padding: 15px;">36-37</td>
+                            <td style="padding: 15px;">30-32</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">32</td>
+                            <td style="padding: 15px;">M</td>
+                            <td style="padding: 15px;">32-33</td>
+                            <td style="padding: 15px;">38-39</td>
+                            <td style="padding: 15px;">32-34</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">34</td>
+                            <td style="padding: 15px;">L</td>
+                            <td style="padding: 15px;">34-35</td>
+                            <td style="padding: 15px;">40-41</td>
+                            <td style="padding: 15px;">32-34</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #eee;">
+                            <td style="padding: 15px; font-weight: bold;">36</td>
+                            <td style="padding: 15px;">XL</td>
+                            <td style="padding: 15px;">36-37</td>
+                            <td style="padding: 15px;">42-43</td>
+                            <td style="padding: 15px;">34-36</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px; font-weight: bold;">38</td>
+                            <td style="padding: 15px;">XXL</td>
+                            <td style="padding: 15px;">38-39</td>
+                            <td style="padding: 15px;">44-45</td>
+                            <td style="padding: 15px;">34-36</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="text-align: center; margin-top: 20px; color: #666;">
+                <i class="fas fa-info-circle"></i> If you're between sizes, we recommend sizing up for comfort
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Jeans specific data
+        const jeansProducts = [
+            {
+                id: 801,
+                name: "Slim Fit Blue Jeans",
+                price: 2499,
+                originalPrice: 4999,
+                image: "../images/Jeans/1_0bb6dd2e-c805-472f-a6d0-330ab1f77e4c.png",
+                fit: "slim",
+                wash: "Medium Wash",
+                stretch: true,
+                rating: 4.6
+            },
+            {
+                id: 802,
+                name: "Regular Fit Black Jeans",
+                price: 2299,
+                originalPrice: 4599,
+                image: "../images/Jeans/4je039-02_1.png",
+                fit: "regular",
+                wash: "Black",
+                stretch: false,
+                rating: 4.5
+            },
+            {
+                id: 803,
+                name: "Skinny Fit Light Blue Jeans",
+                price: 2699,
+                originalPrice: 5399,
+                image: "../images/Jeans/4je039-02_1.png",
+                fit: "skinny",
+                wash: "Light Wash",
+                stretch: true,
+                rating: 4.4
+            },
+            {
+                id: 804,
+                name: "Relaxed Fit Grey Jeans",
+                price: 2199,
+                originalPrice: 4399,
+                image: "../images/Jeans/4je042-02_1.png",
+                fit: "relaxed",
+                wash: "Grey",
+                stretch: true,
+                rating: 4.3
+            },
+            {
+                id: 805,
+                name: "Bootcut Dark Wash Jeans",
+                price: 2799,
+                originalPrice: 5599,
+                image: "../images/Jeans/4MSD2639-02-3222.png",
+                fit: "bootcut",
+                wash: "Dark Wash",
+                stretch: false,
+                rating: 4.7
+            },
+            {
+                id: 806,
+                name: "Tapered Fit Distressed Jeans",
+                price: 2899,
+                originalPrice: 5799,
+                image: "../images/Jeans/4MSD3582-03-325950.png",
+                fit: "tapered",
+                wash: "Distressed",
+                stretch: true,
+                rating: 4.8
+            },
+            {
+                id: 807,
+                name: "Slim Fit White Jeans",
+                price: 2399,
+                originalPrice: 4799,
+                image: "../images/Jeans/88faf7c2b1fb55ea9945d58712023f07.png",
+                fit: "slim",
+                wash: "White",
+                stretch: true,
+                rating: 4.5
+            },
+            {
+                id: 808,
+                name: "Regular Fit Ripped Jeans",
+                price: 2599,
+                originalPrice: 5199,
+                image: "../images/Jeans/j1.png",
+                fit: "regular",
+                wash: "Ripped",
+                stretch: false,
+                rating: 4.6
+            },
+            {
+                id: 808,
+                name: "Regular Fit Ripped Jeans",
+                price: 2599,
+                originalPrice: 5199,
+                image: "../images/Jeans/Snitch_April22_0024-11.png",
+                fit: "regular",
+                wash: "Ripped",
+                stretch: false,
+                rating: 4.6
+            }
+        ];
+
+        // Display products
+        function displayJeans() {
+            const productGrid = document.getElementById('jeans-products');
+            document.getElementById('product-count').textContent = jeansProducts.length;
+            productGrid.innerHTML = jeansProducts.map(product => createProductCard(product)).join('');
+        }
+
+        // Filter by fit
+        function filterByFit(fit) {
+            document.querySelectorAll('.fit-card').forEach(card => card.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+            
+            const filtered = jeansProducts.filter(p => p.fit === fit);
+            const productGrid = document.getElementById('jeans-products');
+            document.getElementById('product-count').textContent = filtered.length;
+            productGrid.innerHTML = filtered.map(product => createProductCard(product)).join('');
+            
+            if (filtered.length === 0) {
+                productGrid.innerHTML = '<p style="text-align: center; grid-column: 1/-1;">No products found in this fit</p>';
+            }
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', displayJeans);
+
+        // Filter and sort functions
+        document.getElementById('waist-filter')?.addEventListener('change', filterJeans);
+        document.getElementById('length-filter')?.addEventListener('change', filterJeans);
+        document.getElementById('sort-filter')?.addEventListener('change', sortJeans);
+
+        function filterJeans() {
+            // Implement filtering logic
+            displayJeans();
+        }
+
+        function sortJeans() {
+            const sortValue = document.getElementById('sort-filter').value;
+            let sorted = [...jeansProducts];
+            
+            if (sortValue === 'price-low') {
+                sorted.sort((a, b) => a.price - b.price);
+            } else if (sortValue === 'price-high') {
+                sorted.sort((a, b) => b.price - a.price);
+            }
+            
+            const productGrid = document.getElementById('jeans-products');
+            productGrid.innerHTML = sorted.map(product => createProductCard(product)).join('');
+        }
+    </script>
+</body>
+</html>

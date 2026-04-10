@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Footwear - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="../index.html">SARDAR</a>
+                    </div>
+                    <ul class="nav-menu">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="new-arrivals.html">New Arrivals</a></li>
+    <li><a href="clothing.html">Clothing</a></li>
+    <li><a href="footwear.html" class="active">Footwear</a></li>
+    <li><a href="accessories.html">Accessories</a></li>
+    <li><a href="sale.html">Sale</a></li>
+</ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=1600'); background-size: cover; background-position: center; padding: 80px 0; text-align: center; color: white;">
+        <div class="container">
+            <h1 style="font-size: 48px; margin-bottom: 20px;">Men's Footwear</h1>
+            <p style="font-size: 18px;">Step up your style with our premium shoe collection</p>
+        </div>
+    </section>
+
+    <!-- Category Sub-nav
+    <div style="background: #f8f9fa; border-bottom: 1px solid #eee;">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 30px; padding: 20px 0; flex-wrap: wrap;">
+                <a href="#sneakers" style="text-decoration: none; color: #333; font-weight: 500;">Sneakers</a>
+                <a href="#formal" style="text-decoration: none; color: #333; font-weight: 500;">Formal Shoes</a>
+                <a href="#casual" style="text-decoration: none; color: #333; font-weight: 500;">Casual Shoes</a>
+                <a href="#sports" style="text-decoration: none; color: #333; font-weight: 500;">Sports Shoes</a>
+                <a href="#sandals" style="text-decoration: none; color: #333; font-weight: 500;">Sandals & Slippers</a>
+                <a href="#boots" style="text-decoration: none; color: #333; font-weight: 500;">Boots</a>
+            </div>
+        </div>
+    </div> -->
+
+    <!-- Products Section -->
+    <section class="products-page" style="padding: 60px 0;">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters" style="margin-bottom: 40px;">
+                <select class="filter-select" id="footwear-category">
+                    <option value="">All Footwear</option>
+                    <option value="sneakers">Sneakers</option>
+                    <option value="formal">Formal Shoes</option>
+                    <option value="casual">Casual Shoes</option>
+                    <option value="sports">Sports Shoes</option>
+                    <option value="sandals">Sandals</option>
+                    <option value="boots">Boots</option>
+                </select>
+                <select class="filter-select" id="size-filter">
+                    <option value="">All Sizes (UK)</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                </select>
+                <select class="filter-select" id="sort-filter">
+                    <option value="default">Sort by: Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Top Rated</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="footwear-products"></div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Footwear products data
+        const footwearProducts = [
+            {
+                id: 301,
+                name: "White Leather Sneakers",
+                price: 3499,
+                originalPrice: 6999,
+                image: "../images/footwear/4msh0119-02_5.png",
+                category: "sneakers",
+                rating: 4.7
+            },
+            {
+                id: 302,
+                name: "Brown Formal Shoes",
+                price: 3999,
+                originalPrice: 7999,
+                image: "../images/footwear/01_d9fee154-1586-40fc-8de0-cc41aca70bad.png",
+                category: "formal",
+                rating: 4.8
+            },
+            {
+                id: 303,
+                name: "Canvas Casual Shoes",
+                price: 1999,
+                originalPrice: 3999,
+                image: "../images/footwear/1_3af98b7e-ddb2-4e8d-abcf-4d4cf5f9c6b6.png",
+                category: "casual",
+                rating: 4.5
+            },
+            {
+                id: 304,
+                name: "Running Sports Shoes",
+                price: 4499,
+                originalPrice: 8999,
+                image: "../images/footwear/4msh0122-02_2.png",
+                category: "sports",
+                rating: 4.6
+            },
+            {
+                id: 305,
+                name: "Leather Sandals",
+                price: 1499,
+                originalPrice: 2999,
+                image: "../images/footwear/4msh0137-02_2.png",
+                category: "sandals",
+                rating: 4.4
+            },
+            {
+                id: 306,
+                name: "Brown Leather Boots",
+                price: 5499,
+                originalPrice: 10999,
+                image: "../images/footwear/freepik__create-a-exact-composition-like-the-reference-img1__43851.png",
+                category: "boots",
+                rating: 4.9
+            },
+            {
+                id: 307,
+                name: "Black Formal Shoes",
+                price: 3799,
+                originalPrice: 7599,
+                image: "../images/footwear/freepik__create-a-exact-composition-like-the-reference-img3__43859.png",
+                category: "formal",
+                rating: 4.7
+            },
+            {
+                id: 308,
+                name: "High Top Sneakers",
+                price: 3999,
+                originalPrice: 7999,
+                image: "../images/footwear/sh0120-02_1.png",
+                category: "sneakers",
+                rating: 4.6
+            },
+            {
+                id: 309,
+                name: "Slip-on Loafers",
+                price: 2499,
+                originalPrice: 4999,
+                image: "../images/footwear/sh0120-02_1.png",
+                category: "casual",
+                rating: 4.5
+            },
+            {
+                id: 310,
+                name: "Training Shoes",
+                price: 3299,
+                originalPrice: 6599,
+                image: "../images/footwear/sh0124-01_1.png",
+                category: "sports",
+                rating: 4.6
+            },
+            {
+                id: 311,
+                name: "Flip Flops",
+                price: 699,
+                originalPrice: 1399,
+                image: "../images/footwear/sh0169-01-43_1_a8fe9792-8ac5-4430-8e0a-721b7a8b516a.png",
+                category: "sandals",
+                rating: 4.3
+            },
+            {
+                id: 312,
+                name: "Winter Boots",
+                price: 6499,
+                originalPrice: 12999,
+                image: "../images/footwear/4msh0119-02_5.png",
+                category: "boots",
+                rating: 4.8
+            }
+        ];
+
+        // Display footwear products
+        function displayFootwearProducts() {
+            const productGrid = document.getElementById('footwear-products');
+            productGrid.innerHTML = footwearProducts.map(product => createProductCard(product)).join('');
+        }
+
+        // Filter functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            displayFootwearProducts();
+            
+            document.getElementById('footwear-category')?.addEventListener('change', filterProducts);
+            document.getElementById('size-filter')?.addEventListener('change', filterProducts);
+            document.getElementById('sort-filter')?.addEventListener('change', filterProducts);
+        });
+
+        function filterProducts() {
+            const category = document.getElementById('footwear-category').value;
+            const size = document.getElementById('size-filter').value;
+            const sort = document.getElementById('sort-filter').value;
+            
+            let filteredProducts = [...footwearProducts];
+            
+            if (category) {
+                filteredProducts = filteredProducts.filter(p => p.category === category);
+            }
+            
+            if (sort === 'price-low') {
+                filteredProducts.sort((a, b) => a.price - b.price);
+            } else if (sort === 'price-high') {
+                filteredProducts.sort((a, b) => b.price - a.price);
+            } else if (sort === 'rating') {
+                filteredProducts.sort((a, b) => b.rating - a.rating);
+            }
+            
+            const productGrid = document.getElementById('footwear-products');
+            if (filteredProducts.length === 0) {
+                productGrid.innerHTML = '<p style="text-align: center; grid-column: 1/-1;">No products found</p>';
+            } else {
+                productGrid.innerHTML = filteredProducts.map(product => createProductCard(product)).join('');
+            }
+        }
+    </script>
+</body>
+</html>

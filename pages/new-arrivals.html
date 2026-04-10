@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Arrivals - SARDAR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <p>🇮🇳 Free Shipping on Orders Above ₹999 | COD Available</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+    <a href="../index.html">SARDAR</a>
+</div>
+                    <ul class="nav-menu">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="new-arrivals.html" class="active">New Arrivals</a></li>
+    <li><a href="clothing.html">Clothing</a></li>
+    <li><a href="footwear.html">Footwear</a></li>
+    <li><a href="accessories.html">Accessories</a></li>
+    <li><a href="sale.html">Sale</a></li>
+</ul>
+                    <div class="nav-icons">
+                        <a href="#" id="search-icon"><i class="fas fa-search"></i></a>
+                        <a href="#" id="user-icon"><i class="far fa-user"></i></a>
+                        <a href="cart.html" class="cart-icon">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1606768666852-3a0c4eccb7ca?w=1600'); background-size: cover; background-position: center; padding: 80px 0; text-align: center; color: white;">
+        <div class="container">
+            <h1 style="font-size: 48px; margin-bottom: 20px;">New Arrivals</h1>
+            <p style="font-size: 18px;">Discover the latest trends in men's fashion</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-page" style="padding: 60px 0;">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters" style="margin-bottom: 40px;">
+                <select class="filter-select" id="category-filter">
+                    <option value="">All Categories</option>
+                    <option value="tshirts">T-Shirts</option>
+                    <option value="shirts">Shirts</option>
+                    <option value="jeans">Jeans</option>
+                    <option value="hoodies">Hoodies</option>
+                    <option value="jackets">Jackets</option>
+                </select>
+                <select class="filter-select" id="size-filter">
+                    <option value="">All Sizes</option>
+                    <option value="s">S</option>
+                    <option value="m">M</option>
+                    <option value="l">L</option>
+                    <option value="xl">XL</option>
+                    <option value="xxl">XXL</option>
+                </select>
+                <select class="filter-select" id="sort-filter">
+                    <option value="default">Sort by: Newest</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="product-grid" id="new-arrivals-products"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section style="padding: 60px 0; background: #f8f9fa;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center;">
+                <div>
+                    <i class="fas fa-truck" style="font-size: 40px; color: #000; margin-bottom: 20px;"></i>
+                    <h3>Free Shipping</h3>
+                    <p>On orders above ₹999</p>
+                </div>
+                <div>
+                    <i class="fas fa-undo-alt" style="font-size: 40px; color: #000; margin-bottom: 20px;"></i>
+                    <h3>Easy Returns</h3>
+                    <p>7-day return policy</p>
+                </div>
+                <div>
+                    <i class="fas fa-shield-alt" style="font-size: 40px; color: #000; margin-bottom: 20px;"></i>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure transactions</p>
+                </div>
+                <div>
+                    <i class="fas fa-headset" style="font-size: 40px; color: #000; margin-bottom: 20px;"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SARDAR</h4>
+                    <p>Premium men's fashion for the modern gentleman. Established in 2024.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-envelope"></i> support@sardar.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, India</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Download App</h4>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-google-play"></i> Google Play
+                        </a>
+                        <a href="#" class="app-btn">
+                            <i class="fab fa-apple"></i> App Store
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SARDAR. All rights reserved. Made with ❤️ in India</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // New arrivals products data
+        const newArrivals = [
+            {
+                id: 101,
+                name: "Premium Cotton Oversized T-Shirt",
+                price: 1499,
+                originalPrice: 2999,
+                image: "../images/Shirts/s7.png",
+                category: "tshirts",
+                badge: "New",
+                rating: 4.8
+            },
+            {
+                id: 102,
+                name: "Linen Blend Summer Shirt",
+                price: 2299,
+                originalPrice: 4599,
+                image: "../images/Shirts/s8.png",
+                category: "shirts",
+                badge: "New",
+                rating: 4.7
+            },
+            {
+                id: 103,
+                name: "Slim Fit Chino Pants",
+                price: 2799,
+                originalPrice: 5599,
+                image: "../images/Polo/3ab566c63dc5b0d037951f6f7e824b83.png",
+                category: "jeans",
+                badge: "New",
+                rating: 4.6
+            },
+            {
+                id: 104,
+                name: "Hooded Sweatshirt",
+                price: 1999,
+                originalPrice: 3999,
+                image: "../images/Jeans/Snitch_April22_0024-11.png",
+                category: "hoodies",
+                badge: "New",
+                rating: 4.9
+            },
+            {
+                id: 105,
+                name: "Denim Jacket",
+                price: 3499,
+                originalPrice: 6999,
+                image: "../images/Jackets/j9.png",
+                category: "jackets",
+                badge: "New",
+                rating: 4.8
+            },
+            {
+                id: 106,
+                name: "Graphic Print T-Shirt",
+                price: 1299,
+                originalPrice: 2599,
+                image: "../images/Jeans/Snitch_April22_0024-11.png",
+                category: "tshirts",
+                badge: "New",
+                rating: 4.5
+            },
+            {
+                id: 107,
+                name: "Linen Blend Blazer",
+                price: 4999,
+                originalPrice: 9999,
+                image: "../images/Shirts/s7.png",
+                category: "blazers",
+                badge: "New",
+                rating: 4.9
+            },
+            {
+                id: 108,
+                name: "Cargo Joggers",
+                price: 1899,
+                originalPrice: 3799,
+                image: "../images/Polo/4MST2226-03_2.png",
+                category: "jeans",
+                badge: "New",
+                rating: 4.7
+            }
+        ];
+
+        // Display new arrivals
+        function displayNewArrivals() {
+            const productGrid = document.getElementById('new-arrivals-products');
+            productGrid.innerHTML = newArrivals.map(product => createProductCard(product)).join('');
+        }
+
+        // Filter functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            displayNewArrivals();
+            
+            document.getElementById('category-filter')?.addEventListener('change', filterProducts);
+            document.getElementById('size-filter')?.addEventListener('change', filterProducts);
+            document.getElementById('sort-filter')?.addEventListener('change', filterProducts);
+        });
+
+        function filterProducts() {
+            const category = document.getElementById('category-filter').value;
+            const size = document.getElementById('size-filter').value;
+            const sort = document.getElementById('sort-filter').value;
+            
+            let filteredProducts = [...newArrivals];
+            
+            if (category) {
+                filteredProducts = filteredProducts.filter(p => p.category === category);
+            }
+            
+            if (sort === 'price-low') {
+                filteredProducts.sort((a, b) => a.price - b.price);
+            } else if (sort === 'price-high') {
+                filteredProducts.sort((a, b) => b.price - a.price);
+            }
+            
+            const productGrid = document.getElementById('new-arrivals-products');
+            if (filteredProducts.length === 0) {
+                productGrid.innerHTML = '<p style="text-align: center; grid-column: 1/-1;">No products found</p>';
+            } else {
+                productGrid.innerHTML = filteredProducts.map(product => createProductCard(product)).join('');
+            }
+        }
+    </script>
+</body>
+</html>
